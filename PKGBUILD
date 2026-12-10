@@ -4,7 +4,7 @@
 
 pkgname=prisma-access-browser-bin
 _pkgname=prisma-access-browser
-pkgver=158.19.6.108
+pkgver=159.21.6.59
 pkgrel=1
 pkgdesc="Prisma Access Browser - the secure enterprise browser by Palo Alto Networks"
 arch=('x86_64')
@@ -36,7 +36,7 @@ _channel=stable
 source=('pab-protection.service')
 source_x86_64=("https://updates.talon-sec.com/linux/${_pkgname}/deb/pool/stable/main/${_pkgname}-${_channel}_${pkgver}-1_amd64.deb")
 sha256sums=('21c63288fcdda7699663e47b8ddd323f366c9c1bd736656f33f0fcff0a60f9d8')
-sha256sums_x86_64=('9ef27af0a8cfa3c72d7a55f9426369133552b484df345e5198248fe0f8b3aaac')
+sha256sums_x86_64=('6c27a97e42598fd9bf256dc6b2e0d48174d451f6f0536f955f8df5f4a2392463')
 
 package() {
 	bsdtar -xf data.tar.xz -C "$pkgdir/"

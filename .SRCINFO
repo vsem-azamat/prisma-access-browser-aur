@@ -1,6 +1,6 @@
 pkgbase = prisma-access-browser-bin
 	pkgdesc = Prisma Access Browser - the secure enterprise browser by Palo Alto Networks
-	pkgver = 158.19.6.108
+	pkgver = 159.21.6.59
 	pkgrel = 1
 	url = https://docs.paloaltonetworks.com/prisma-access-browser
 	install = prisma-access-browser-bin.install
@@ -26,7 +26,7 @@ pkgbase = prisma-access-browser-bin
 	options = !strip
 	source = pab-protection.service
 	sha256sums = 21c63288fcdda7699663e47b8ddd323f366c9c1bd736656f33f0fcff0a60f9d8
-	source_x86_64 = https://updates.talon-sec.com/linux/prisma-access-browser/deb/pool/stable/main/prisma-access-browser-stable_158.19.6.108-1_amd64.deb
-	sha256sums_x86_64 = 9ef27af0a8cfa3c72d7a55f9426369133552b484df345e5198248fe0f8b3aaac
+	source_x86_64 = https://updates.talon-sec.com/linux/prisma-access-browser/deb/pool/stable/main/prisma-access-browser-stable_159.21.6.59-1_amd64.deb
+	sha256sums_x86_64 = 6c27a97e42598fd9bf256dc6b2e0d48174d451f6f0536f955f8df5f4a2392463
 
 pkgname = prisma-access-browser-bin
